@@ -1,0 +1,256 @@
+/* orbitron-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Orbitron';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/orbitron-v34-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* orbitron-500 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Orbitron';
+  font-style: normal;
+  font-weight: 500;
+  src: url('../fonts/orbitron-v34-latin-500.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* orbitron-600 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Orbitron';
+  font-style: normal;
+  font-weight: 600;
+  src: url('../fonts/orbitron-v34-latin-600.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* orbitron-700 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Orbitron';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/orbitron-v34-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* orbitron-800 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Orbitron';
+  font-style: normal;
+  font-weight: 800;
+  src: url('../fonts/orbitron-v34-latin-800.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* orbitron-900 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Orbitron';
+  font-style: normal;
+  font-weight: 900;
+  src: url('../fonts/orbitron-v34-latin-900.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* ====== Общие настройки ====== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+    background: #f9f9f9;
+    color: #333;
+    line-height: 1.5;
+}
+
+/* ====== Контейнер ====== */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.header {
+    background-color: blue;
+    margin-bottom: 40px;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 20px;
+}
+
+.logo h3  {
+    color: white;
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.links a {
+    color: white;
+    font-size: 18px;
+    text-decoration: none;
+    margin: 0 10px;
+
+    transition: 0.2s;
+}
+
+.links a:hover {
+    font-size: 22px;
+    opacity: 0.7;
+}
+
+.header-btn a {
+    color: white;
+    font-size: 19px;
+    text-decoration: none;
+
+    background-color: orange;
+    padding: 15px 25px;
+    border-radius: 15px;
+
+    transition: 0.2s;
+}
+
+.header-btn a:hover {
+    font-size: 22px;
+    opacity: 0.7;
+}
+
+.main-title h1 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.main-title p {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.main-title a {
+    font-size: 18px;
+    text-decoration: none;
+    text-transform: uppercase;
+    color: black;
+
+    transition: 0.2s;
+}
+
+.main-title a:hover {
+    font-size: 22px;
+    opacity: 0.7;
+}
+
+.main-wrapper {
+    background: white;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    max-width: 900px;
+    margin: 40px auto;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.main-wrapper:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.main-choose {
+    background: #f9f9f9;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+    max-width: 600px;
+    margin: 30px auto;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #333;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.main-choose:hover {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+    transform: translateY(-3px);
+}
+
+.main-choose select {
+    width: 100%;
+    padding: 12px 16px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #fff;
+    color: #333;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg width='14' height='10' viewBox='0 0 14 10' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='gray' d='M7 10L0 0h14L7 10z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 12px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.main-choose select:focus {
+    border-color: #4e9af1;
+    box-shadow: 0 0 0 3px rgba(78, 154, 241, 0.3);
+    outline: none;
+}
+
+.to {
+    margin-bottom: 10px;
+}
+
+.choose-title h4 {
+    margin-bottom: 10px;
+}
+
+.from {
+    margin-bottom: 10px;
+}
+
+.footer {
+    background-color: blue;
+    color: white;
+    padding: 20px 10px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-logo h4  {
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.text-about {
+    font-size: 18px;
+    width: 500px;
+}
+
+.footer-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 120px;
+}
+
+.footer-nav a {
+    color: white;
+    font-size: 18px;
+    text-decoration: none;
+    margin: 0 10px;
+
+    transition: 0.2s;
+}
+
+.footer-nav a:hover {
+    font-size: 22px;
+    opacity: 0.7;
+}

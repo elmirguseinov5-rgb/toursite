@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/styles/about.css">
+    <link rel="stylesheet" href="assets/styles/contacts.css">
+    <link rel="stylesheet" href="assets/styles/home.css">
+    <link rel="stylesheet" href="assets/styles/index.css">
+    <link rel="stylesheet" href="assets/styles/reset.css">
+    <title>Contact</title>
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h3>Take flight</h3>
+                </div>
+                <nav class="header-nav nav-links">
+                    <div class="links">
+                        <a href="home.html">Home</a>
+                        <a href="index.html">Take flight</a>
+                        <a href="about.html">About</a>
+                        <a href="contacts.html">Contact</a>
+                        <a href="services.html">Services</a>
+                        <a href="location.html">Location</a>
+                    </div>
+                </nav>
+                <div class="header-btn">
+                    <a href="signin.html" class="sign-in">Sign in</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="contacts-section">
+        <h2>Contact Us</h2>
+        <p class="intro">
+            We’re here to help you plan your perfect trip! Whether you have questions about bookings, payments, or need
+            travel advice, our support team is ready to assist you 24/7.
+        </p>
+
+        <div class="contact-info">
+            <div class="contact-item">
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path
+                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.86 19.86 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 13 13 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 13 13 0 0 0 2.81.7 2 2 0 0 1 1.72 2z">
+                    </path>
+                </svg>
+                <span>+1 (800) 123-4567</span>
+            </div>
+            <div class="contact-item">
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16v16H4z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+                <span>support@yourtravel.com</span>
+            </div>
+            <div class="contact-item">
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path>
+                    <circle cx="12" cy="9" r="2.5"></circle>
+                </svg>
+                <span>123 Travel Lane, Wanderlust City</span>
+            </div>
+        </div>
+
+        <h3>Send us a message</h3>
+        <form action="/send-message" method="POST" class="contact-form">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required placeholder="Your name">
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="you@example.com">
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Write your message here..."></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+
+        <div class="social-links">
+            <a href="#" aria-label="Facebook" class="social-icon facebook">
+                <svg fill="currentColor" viewBox="0 0 24 24" width="24" height="24">
+                    <path
+                        d="M22 12a10 10 0 1 0-11.6 9.85v-6.96h-2.7v-2.9h2.7v-2.2c0-2.68 1.6-4.15 4.05-4.15 1.17 0 2.4.2 2.4.2v2.65h-1.35c-1.33 0-1.75.82-1.75 1.66v2h3l-.48 2.9h-2.5v6.96A10 10 0 0 0 22 12">
+                    </path>
+                </svg>
+            </a>
+            <a href="#" aria-label="Twitter" class="social-icon twitter">
+                <svg fill="currentColor" viewBox="0 0 24 24" width="24" height="24">
+                    <path
+                        d="M23 3a10.9 10.9 0 0 1-3.14.86A4.48 4.48 0 0 0 22.4.36a9.15 9.15 0 0 1-2.88 1.1A4.52 4.52 0 0 0 16.6 0c-2.66 0-4.8 2.28-4.8 5.07 0 .4.05.79.13 1.17-4-.21-7.5-2.25-9.87-5.33a5.28 5.28 0 0 0-.65 2.56c0 1.77.87 3.34 2.2 4.25a4.48 4.48 0 0 1-2.17-.6v.06c0 2.48 1.77 4.54 4.14 5a4.42 4.42 0 0 1-2.15.09c.6 2 2.34 3.47 4.4 3.52A9.06 9.06 0 0 1 0 19.53a12.85 12.85 0 0 0 6.92 2">
+                    </path>
+                </svg>
+            </a>
+            <a href="#" aria-label="Instagram" class="social-icon instagram">
+                <svg fill="currentColor" viewBox="0 0 24 24" width="24" height="24">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                    <path d="M16 11.37A4 4 0 1 1 9.37 8a4 4 0 0 1 6.63 3.37z"></path>
+                    <line x1="17.5" y1="6.5" x2="17.5" y2="6.5"></line>
+                </svg>
+            </a>
+            <a href="#" aria-label="LinkedIn" class="social-icon linkedin">
+                <svg fill="currentColor" viewBox="0 0 24 24" width="24" height="24">
+                    <path d="M16 8a6 6 0 0 1 6 6v6h-4v-6a2 2 0 0 0-4 0v6h-4v-6a6 6 0 0 1 6-6z"></path>
+                    <rect x="2" y="9" width="4" height="12"></rect>
+                    <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+            </a>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h4>
+                        <a class="footer-link" href="index.html">
+                            Take flight
+                        </a>
+                    </h4>
+                </div>
+                <div class="footer-text">
+                    <p class="text-about">
+                        Our flight services operate exclusively from selected departure cities across Europe, ensuring
+                        convenient access to our destinations for travelers within the region. By focusing on key hubs,
+                        we provide seamless connections, reliable schedules, and exceptional service, making your
+                        journey as smooth and enjoyable as your chosen destination.
+                    </p>
+                </div>
+                <nav class="footer-nav nav-links">
+                    <a href="home.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="contacts.html">Contact</a>
+                    <a href="services.html">Services</a>
+                    <a href="location.html">Location</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

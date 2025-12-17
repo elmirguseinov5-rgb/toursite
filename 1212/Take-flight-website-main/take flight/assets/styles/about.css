@@ -1,0 +1,151 @@
+.about-main {
+    margin-bottom: 50px;
+}
+
+.about-content {
+    max-width: 1000px;
+    width: 100%;
+}
+
+.about-content-start {
+    background-color: white;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    border-radius: 15px;
+
+    padding: 20px;
+    margin-bottom: 40px;
+}
+
+.about-content-start h3 {
+    text-align: center;
+    font-size: 20px;
+    font-weight: 500;
+
+    margin-bottom: 15px;
+}
+
+.about-content-start p {
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.convenience {
+    max-width: 1000px;
+    width: 100%;
+}
+
+.convenience-content {
+    background-color: white;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    border-radius: 15px;
+
+    padding: 20px;
+    margin-bottom: 40px;
+}
+
+.convenience-content h3 {
+    text-align: center;
+    font-size: 20px;
+    font-weight: 500;
+
+    margin-bottom: 15px;
+}
+
+.convenience-content p {
+    font-size: 20px;
+    font-weight: 400;
+
+    margin-bottom: 15px;
+}
+
+.convenience-content a {
+    text-decoration: none;
+    color: black;
+    text-transform: uppercase;
+    font-size: 20px;
+    font-weight: 500;
+
+    transition: 0.2s;
+}
+
+.convenience-content a:hover {
+    opacity: 0.7;
+    font-size: 22px;
+}
+
+.uniqe {
+    max-width: 1000px;
+    width: 100%;
+}
+
+.uniqe-content {
+    background-color: white;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    border-radius: 15px;
+
+    padding: 20px;
+    margin-bottom: 40px;
+}
+
+.uniqe-content h3 {
+    text-align: center;
+    font-size: 20px;
+    font-weight: 500;
+
+    margin-bottom: 15px;
+}
+
+.uniqe-content p {
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.support {
+    max-width: 1000px;
+    width: 100%;
+}
+
+.support-content {
+    background-color: white;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    border-radius: 15px;
+
+    padding: 20px;
+    margin-bottom: 40px;
+}
+
+.support-content h3 {
+    text-align: center;
+    font-size: 20px;
+    font-weight: 500;
+
+    margin-bottom: 15px;
+}
+
+.support-content p {
+    font-size: 20px;
+    font-weight: 400;
+
+    margin-bottom: 15px;
+}
+
+.support-contacts {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.support-contacts a {
+    color: black;
+    font-size: 20px;
+    font-weight: 400;
+    text-decoration: none;
+
+    transition: 0.2s;
+    padding-bottom: 10px;
+}
+
+.support-contacts a:hover {
+    font-size: 22px;
+    opacity: 0.7;
+}

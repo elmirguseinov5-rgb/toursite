@@ -1,0 +1,83 @@
+.sign-main {
+    background: linear-gradient(135deg, #f5f7fa, #e4ebf0);
+    padding: 80px 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.signin-card {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    background: white;
+
+    padding: 40px 30px;
+    border-radius: 15px;
+    max-width: 400px;
+    width: 100%;
+
+    text-align: center;
+}
+
+.signin-card h2 {
+    font-size: 1.8rem;
+    color: #2c3e50;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 0.95rem;
+    color: #555;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus {
+    border-color: #ff6b6b;
+}
+
+.signin-btn {
+    background-color: #ff6b6b;
+    color: white;
+    padding: 12px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    width: 100%;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.signin-btn:hover {
+    background-color: #e65a5a;
+}
+
+.signin-footer {
+    margin-top: 15px;
+    font-size: 0.9rem;
+    color: #777;
+}
+
+.signin-footer a {
+    color: #ff6b6b;
+    text-decoration: none;
+}
+
+.signin-footer a:hover {
+    text-decoration: underline;
+}
